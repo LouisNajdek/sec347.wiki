@@ -1,0 +1,1 @@
+Summarize (bullet lists is fine) the types of bias we covered in Module 3 lecture
